@@ -1,0 +1,25 @@
+# WordPress credentials - DO NOT commit
+hieuhouse/wp-config.php
+
+# Uploads & media
+hieuhouse/wp-content/uploads/
+
+# Cache & performance
+hieuhouse/wp-content/cache/
+hieuhouse/wp-content/litespeed/
+hieuhouse/.litespeed_conf.dat
+
+# Backups
+hieuhouse/wp-content/ai1wm-backups/
+hieuhouse/wp-content/upgrade/
+hieuhouse/wp-content/upgrade-temp-backup/
+
+# Logs
+hieuhouse/error_log
+hieuhouse/wp-content/debug.log
+
+# IDE
+hieuhouse/.idea/
+
+# Node
+node_modules/

@@ -1,0 +1,2247 @@
+# Copyright (C) 2024 WPDeveloper
+# This file is distributed under the GPL-3.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: BetterLinks Pro 2.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/betterlinks-pro\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-12-22T05:34:20+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: betterlinks-pro\n"
+
+#. Plugin Name of the plugin
+#: betterlinks-pro.php
+#: includes/Admin/Notices.php:19
+msgid "BetterLinks Pro"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: betterlinks-pro.php
+msgid "https://betterlinks.io/"
+msgstr ""
+
+#. Description of the plugin
+#: betterlinks-pro.php
+msgid "Get access to Individual Analytics, Role Management, Google Analytics Integration & many more amazing features to track & run successful marketing campaigns."
+msgstr ""
+
+#. Author of the plugin
+#: betterlinks-pro.php
+msgid "WPDeveloper"
+msgstr ""
+
+#. Author URI of the plugin
+#: betterlinks-pro.php
+msgid "https://wpdeveloper.com"
+msgstr ""
+
+#: includes/Admin/Metabox.php:42
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:45
+msgid "Disable Auto-Link Keywords"
+msgstr ""
+
+#: includes/Admin/Metabox.php:131
+msgid "307 (Temporary)"
+msgstr ""
+
+#: includes/Admin/Metabox.php:135
+msgid "302 (Temporary)"
+msgstr ""
+
+#: includes/Admin/Metabox.php:139
+msgid "301 (Permanent)"
+msgstr ""
+
+#: includes/Admin/Metabox.php:143
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/CreateLinkExternally/index.js:11
+msgid "Cloaked"
+msgstr ""
+
+#: includes/Admin/Metabox.php:148
+msgid "A BetterLink for this post will be generated on publish"
+msgstr ""
+
+#: includes/Admin/Metabox.php:163
+msgid "Link already exists, try another ..."
+msgstr ""
+
+#: includes/Admin/Metabox.php:166
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/AutoLinkCreate/index.js:73
+#: dev_betterlinks/components/AutoLinkCreate/index.js:79
+#: dev_betterlinks/components/CreateLinkExternally/index.js:33
+msgid "BetterLinks Category"
+msgstr ""
+
+#: includes/Admin/Metabox.php:181
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/CreateLinkExternally/index.js:36
+msgid "Redirect Type"
+msgstr ""
+
+#: includes/Admin/Metabox.php:206
+msgid "Disable Auto-Create Links on this post"
+msgstr ""
+
+#: includes/Admin/Metabox.php:394
+msgid "BetterLinks Affiliate Disclosure"
+msgstr ""
+
+#: includes/Admin/Metabox.php:420
+msgid "Enable Affiliate Disclosure on this post"
+msgstr ""
+
+#: includes/Admin/Metabox.php:427
+msgid "Choose Affiliate Disclosure Position"
+msgstr ""
+
+#: includes/Admin/Metabox.php:430
+#: dev_betterlinks/utils/helper.js:199
+msgid "Top"
+msgstr ""
+
+#: includes/Admin/Metabox.php:433
+#: dev_betterlinks/utils/helper.js:203
+msgid "Bottom"
+msgstr ""
+
+#: includes/Admin/Metabox.php:436
+#: dev_betterlinks/utils/helper.js:207
+msgid "Top & Bottom"
+msgstr ""
+
+#: includes/Admin/Metabox.php:441
+msgid "Affiliate Disclosure Text"
+msgstr ""
+
+#: includes/Admin/Notices.php:16
+msgid "Activate Now!"
+msgstr ""
+
+#: includes/Admin/Notices.php:16
+msgid "Install Now!"
+msgstr ""
+
+#: includes/Admin/Notices.php:19
+msgid "requires"
+msgstr ""
+
+#: includes/Admin/Notices.php:19
+#: includes/Admin/views/email-report-template.php:7
+msgid "BetterLinks"
+msgstr ""
+
+#: includes/Admin/Notices.php:19
+msgid "core plugin to be installed. Please get the plugin now!"
+msgstr ""
+
+#: includes/Admin/Notices.php:66
+msgid "Plugin couldn't be activated."
+msgstr ""
+
+#: includes/Admin/Notices.php:68
+msgid "BetterLinks is activated!"
+msgstr ""
+
+#: includes/Admin/Notices.php:76
+msgid "Plugin is installed successfully!"
+msgstr ""
+
+#: includes/Admin/views/email-report-template.php:19
+msgid "Your Broken Link Checker Report"
+msgstr ""
+
+#: includes/Admin/views/email-report-template.php:37
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:503
+msgid "Total Links"
+msgstr ""
+
+#: includes/Admin/views/email-report-template.php:38
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:510
+msgid "Links Scanned"
+msgstr ""
+
+#: includes/Admin/views/email-report-template.php:39
+msgid "Broken Links Found"
+msgstr ""
+
+#: includes/Admin/views/email-report-template.php:53
+msgid "View Broken Link Checker"
+msgstr ""
+
+#: includes/Admin/views/password-protect-form.php:93
+msgid "Password doesn't match."
+msgstr ""
+
+#: includes/Admin/views/password-protect-form.php:132
+#: assets/js/components/link-extend.5514817d7ceba8269106.js:1
+#: dev_betterlinks/components/PasswordProtection/PasswordField.js:39
+msgid "Password"
+msgstr ""
+
+#: includes/API/UTM.php:203
+msgid "Updated successfully"
+msgstr ""
+
+#: includes/API/UTM.php:213
+msgid "Update failed"
+msgstr ""
+
+#: includes/Elementor.php:40
+msgid "Advanced"
+msgstr ""
+
+#: includes/Elementor.php:52
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: assets/js/components/link-extend.5514817d7ceba8269106.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:137
+#: dev_betterlinks/components/FullSiteLinkChecker/flc.helper.js:121
+#: dev_betterlinks/components/LinkExtend/index.js:19
+msgid "Status"
+msgstr ""
+
+#: includes/Elementor.php:55
+#: dev_betterlinks/utils/data.js:5
+msgid "Active"
+msgstr ""
+
+#: includes/Elementor.php:56
+#: dev_betterlinks/utils/data.js:13
+msgid "Expired"
+msgstr ""
+
+#: includes/Elementor.php:57
+#: dev_betterlinks/utils/data.js:17
+msgid "Draft"
+msgstr ""
+
+#: includes/Elementor.php:68
+#: dev_betterlinks/components/Expired/index.js:21
+msgid "Expire"
+msgstr ""
+
+#: includes/Elementor.php:70
+#: includes/Elementor.php:135
+msgid "On"
+msgstr ""
+
+#: includes/Elementor.php:71
+#: includes/Elementor.php:136
+msgid "Off"
+msgstr ""
+
+#: includes/Elementor.php:84
+#: dev_betterlinks/components/Expired/index.js:32
+#: dev_betterlinks/components/Rotation/index.js:258
+msgid "Expire After"
+msgstr ""
+
+#: includes/Elementor.php:87
+#: includes/Elementor.php:101
+#: assets/js/components/link-extend.5514817d7ceba8269106.js:1
+#: dev_betterlinks/components/Expired/index.js:34
+#: dev_betterlinks/components/Expired/index.js:40
+#: dev_betterlinks/components/LinkExtend/index.js:33
+msgid "Date"
+msgstr ""
+
+#: includes/Elementor.php:88
+#: includes/Elementor.php:121
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/Expired/index.js:35
+#: dev_betterlinks/components/Expired/index.js:45
+#: dev_betterlinks/components/Rotation/index.js:10
+#: dev_betterlinks/components/Rotation/index.js:285
+#: dev_betterlinks/components/SplitTest/SplitWinnerDetails.js:30
+#: dev_betterlinks/utils/helper.js:238
+msgid "Clicks"
+msgstr ""
+
+#: includes/Elementor.php:133
+msgid "Redirect URL after Expiration"
+msgstr ""
+
+#: includes/Elementor.php:150
+#: dev_betterlinks/components/Expired/index.js:51
+#: dev_betterlinks/components/Expired/index.js:63
+msgid "Redirect URL"
+msgstr ""
+
+#: includes/Traits/BrokenLinks.php:39
+msgid "Summarized Report Of Broken Links On Your Site."
+msgstr ""
+
+#: includes/Traits/UTM.php:55
+msgid "Campaign field is empty"
+msgstr ""
+
+#: includes/Traits/UTM.php:63
+msgid "Campaign already exists"
+msgstr ""
+
+#: includes/Traits/UTM.php:72
+msgid "Template already exists"
+msgstr ""
+
+#: assets/js/components/affiliate-disclosure-settings-pro.32b097152c8adbd4f459.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:17
+msgid "Disclosure Preview"
+msgstr ""
+
+#: assets/js/components/affiliate-disclosure-settings-pro.32b097152c8adbd4f459.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:31
+msgid "Affiliate Link Disclosure"
+msgstr ""
+
+#: assets/js/components/affiliate-disclosure-settings-pro.32b097152c8adbd4f459.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:35
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:82
+msgid "When enabled, this will allow you to add an Affiliate Link Disclosure to your desired page & post. For more info, "
+msgstr ""
+
+#: assets/js/components/affiliate-disclosure-settings-pro.32b097152c8adbd4f459.js:1
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:41
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:88
+#: dev_betterlinks/components/DynamicRedirect/index.js:222
+#: dev_betterlinks/components/PasswordProtection/index.js:26
+#: dev_betterlinks/components/Rotation/index.js:211
+#: dev_betterlinks/components/ShortLinkCustomDomain/ApacheConfig.js:14
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:48
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:69
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:103
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:193
+#: dev_betterlinks/components/ShortLinkCustomDomain/NginxConfig.js:15
+msgid "Click Here"
+msgstr ""
+
+#: assets/js/components/affiliate-disclosure-settings-pro.32b097152c8adbd4f459.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:62
+msgid "Enable Preview"
+msgstr ""
+
+#: assets/js/components/affiliate-disclosure-settings-pro.32b097152c8adbd4f459.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:78
+msgid "Enable by Default"
+msgstr ""
+
+#: assets/js/components/affiliate-disclosure-settings-pro.32b097152c8adbd4f459.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:111
+msgid "Disclosure Position"
+msgstr ""
+
+#: assets/js/components/affiliate-disclosure-settings-pro.32b097152c8adbd4f459.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/index.js:114
+msgid "Select the position where you want to show the Affiliate Disclosure"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:37
+msgid "Note: "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:38
+msgid "The following settings will work as a preset for your new keyword added afterward"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:46
+msgid "Enabling this option will Disable all Auto-Link Keywords across posts and pages"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:96
+msgid "Left Boundary "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:97
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:132
+msgid "Set the condition to identify the keyword before the main keyword"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:119
+msgid "Keyword Before "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:120
+msgid "Set the keyword to match the left boundary condition to create the auto link"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:131
+msgid "Right Boundary "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:154
+msgid "Keyword After "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:155
+msgid "Set the keyword to match the right boundary condition to create the auto link"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:166
+msgid "Limit "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:167
+msgid "Set the keyword limit to create the auto links according to the limit"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:186
+msgid "Default Post Types "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:187
+msgid "Select the post types to create the auto-link keywords in those selected particular types only"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:219
+msgid "Post Category "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:221
+msgid "Create links to the post under the selected category. Post categories and tags won’t work with the page"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:253
+msgid "Post Tags "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:255
+msgid "Create links to the post under the selected tags. Post categories and tags won’t work with the page"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:289
+msgid "Auto-Linked Keywords Icon"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:290
+msgid "If enabled, this will show a link icon (🔗) beside your auto-linked keywords"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:308
+msgid "Auto-Link Keywords inside "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:310
+msgid "Headings"
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:311
+msgid "if enabled, keywords will be automatically linked in the heading tags as well."
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:330
+msgid "Disable Auto-link keywords "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:332
+msgid "for Post Types "
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: dev_betterlinks/components/AutoLinkKeywords/AutoLinkKeywordsProSettings.js:334
+msgid "Select those post types where you don't want betterlinks' autolink keywords feature to take effect."
+msgstr ""
+
+#: assets/js/components/auto-keyword-settings-pro.4408fc672cc4e61a3f4b.js:1
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: assets/js/components/customize-meta-tags-pro.d35ee5f63b9dca579ae3.js:1
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/AutoLinkCreate/index.js:55
+#: dev_betterlinks/components/ExternalAnalytics/GA/index.js:20
+#: dev_betterlinks/components/TooltipIcon/index.js:10
+msgid "Click here"
+msgstr ""
+
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: dev_betterlinks/components/AutoLinkCreate/CheckList.js:16
+msgid "This will allow you to create links automatically for each of your published"
+msgstr ""
+
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: assets/js/components/role-management.d4960e0ff0bef05e56f2.js:1
+#: dev_betterlinks/components/AutoLinkCreate/index.js:9
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:9
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:53
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:47
+#: dev_betterlinks/components/ExternalAnalytics/index.js:20
+#: dev_betterlinks/components/ExternalAnalytics/index.js:59
+#: dev_betterlinks/components/RoleManagement/index.js:54
+#: dev_betterlinks/components/RoleManagement/index.js:100
+#: dev_betterlinks/components/RoleManagement/index.js:106
+msgid "Save Settings"
+msgstr ""
+
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: assets/js/components/role-management.d4960e0ff0bef05e56f2.js:1
+#: dev_betterlinks/components/AutoLinkCreate/index.js:16
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:53
+#: dev_betterlinks/components/ExternalAnalytics/index.js:59
+#: dev_betterlinks/components/RoleManagement/index.js:75
+msgid "Saving..."
+msgstr ""
+
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: assets/js/components/role-management.d4960e0ff0bef05e56f2.js:1
+#: dev_betterlinks/components/AutoLinkCreate/index.js:16
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:53
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:47
+#: dev_betterlinks/components/ExternalAnalytics/index.js:59
+#: dev_betterlinks/components/RoleManagement/index.js:95
+msgid "Saved!"
+msgstr ""
+
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: dev_betterlinks/components/AutoLinkCreate/index.js:62
+msgid "Enable Auto-Create Links"
+msgstr ""
+
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: dev_betterlinks/components/AutoLinkCreate/index.js:70
+msgid "Post Shortlinks"
+msgstr ""
+
+#: assets/js/components/auto-link-create.851c61ea2303272aaf33.js:1
+#: dev_betterlinks/components/AutoLinkCreate/index.js:76
+msgid "Page Shortlinks"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:33
+msgid "Scheduled Scan"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:35
+msgid "Enable"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:35
+msgid "\"Scheduled Scan\""
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:36
+msgid "to automatically scan broken links on your website."
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:47
+msgid "Saving.."
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:56
+msgid "Enable Scheduled Scan"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:64
+msgid "Frequency"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:78
+msgid "Day"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/BrokenLinks/ScheduleScan.js:92
+#: dev_betterlinks/components/DynamicRedirect/index.js:59
+msgid "Time"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:10
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:35
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:37
+msgid "Test Report"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:64
+msgid "Enable Reporting"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:72
+msgid "Reporting Email"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:80
+msgid "Reporting Email Subject"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:89
+msgid "Reporting Test"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:28
+msgid "Email Sending.."
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:35
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:37
+msgid "Email Sending..."
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:35
+msgid "Email Sent"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/Reporting.js:37
+msgid "Failed Delivery"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:23
+msgid "Bulk Actions"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:24
+msgid "Delete"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:31
+msgid "Are you sure you want to delete selected logs permanently?"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:36
+msgid "Apply"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:114
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:302
+msgid "Resume Scan"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:132
+#: dev_betterlinks/components/FullSiteLinkChecker/flc.helper.js:66
+msgid "Link"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:165
+msgid "Short URL"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:184
+msgid "Copy Link"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:192
+#: dev_betterlinks/components/DynamicRedirect/index.js:192
+#: dev_betterlinks/components/Geographic/index.js:34
+#: dev_betterlinks/components/Rotation/index.js:123
+#: dev_betterlinks/components/Technology/index.js:104
+#: dev_betterlinks/components/Technology/index.js:144
+#: dev_betterlinks/components/Time/index.js:24
+#: dev_betterlinks/components/Time/index.js:60
+msgid "Target URL"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:203
+#: dev_betterlinks/components/UTMBuilderPro/index.js:334
+msgid "Update"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:217
+msgid "Action"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:232
+msgid "Are you sure you want to delete log permanently?"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:453
+msgid "Remove Log"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:462
+msgid "Instant Scan"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:468
+#: dev_betterlinks/components/BrokenLinks/index.js:480
+msgid "Please Wait..."
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:472
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:296
+msgid "Start New Scan"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:493
+msgid "Scan is Complete."
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:517
+msgid " Broken Links Found"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:524
+msgid "401 Unauthorised Links Found"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:531
+msgid "403 Forbidden Links Found"
+msgstr ""
+
+#: assets/js/components/broken-links-pro.7c0d3270aafd9d132bed.js:1
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/BrokenLinks/index.js:548
+#: dev_betterlinks/components/FullSiteLinkChecker/DataTable.js:14
+msgid "Broken Link Reports"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:7
+msgid "Please add the following A record to your DNS settings. "
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/CustomTrackingScripts.js:15
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:13
+msgid "Learn More"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:18
+msgid "Record Type:"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:23
+msgid "Host:"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:26
+msgid "Use"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:26
+msgid "for root domain"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:31
+msgid "Value:"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:36
+msgid "Please note that it may take up to"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:36
+msgid "72 hours"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ARecordConfig.js:37
+msgid "for the A record to propagate, depending on your domain provider"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ApacheConfig.js:7
+msgid "Copy and place the following rewrite rule at the beginning of the"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ApacheConfig.js:8
+msgid "file in your website's root directory. For more info "
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/NginxConfig.js:7
+msgid "Copy and place the following rewrite rule Inside the Server Block of your Nginx configuration & make sure add this before the"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/NginxConfig.js:8
+msgid "location block"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ServerConfig.js:8
+msgid "Select your server type"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ServerConfig.js:14
+msgid "Apache"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/ServerConfig.js:20
+msgid "Nginx"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:56
+msgid "Enable Custom Domain"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:60
+msgid "Enabling this option will allow you to create short link using a custom domain. Make sure your provided custom domain is properly pointed to this WordPress Installation. For more info, "
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:90
+msgid "Custom Domain"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:94
+msgid "Enter a valid URL pointing to this WordPress Installation. Ensure it contains HTTP protocol and does not end with a slash (/). For more info "
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:116
+msgid "Ex: http://example.com"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:24
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:139
+msgid "Verify"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:150
+msgid "Verification Complete"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:151
+msgid "The domain is not pointed to this WordPress installation"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:159
+msgid "Domain Configuration"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:183
+msgid "Server Configuration"
+msgstr ""
+
+#: assets/js/components/custom-domain-pro.d5c7ec8012c295377f39.js:1
+#: dev_betterlinks/components/ShortLinkCustomDomain/index.js:187
+msgid "Choose your server according to your WordPress installation server type. For more info "
+msgstr ""
+
+#: assets/js/components/custom-scripts.21415a3367c2f2997a8b.js:1
+#: dev_betterlinks/components/CustomTrackingScripts/index.js:9
+msgid "Custom Scripts"
+msgstr ""
+
+#: assets/js/components/custom-scripts.21415a3367c2f2997a8b.js:1
+#: dev_betterlinks/components/CustomTrackingScripts/index.js:24
+msgid "Heads up! "
+msgstr ""
+
+#: assets/js/components/custom-scripts.21415a3367c2f2997a8b.js:1
+#: dev_betterlinks/components/CustomTrackingScripts/index.js:25
+msgid "The custom script only works with Cloaked Redirects right now. It's not available for 301, 302 or 307 redirect types."
+msgstr ""
+
+#: assets/js/components/custom-scripts.21415a3367c2f2997a8b.js:1
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/CustomTrackingScripts/index.js:36
+#: dev_betterlinks/components/ExternalAnalytics/CustomTrackingScripts.js:51
+msgid "Your custom tracking script's here..."
+msgstr ""
+
+#: assets/js/components/custom-scripts.21415a3367c2f2997a8b.js:1
+#: dev_betterlinks/components/CustomTrackingScripts/index.js:44
+msgid "Custom tracking script field can't be empty"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:80
+#: dev_betterlinks/components/CustomizeMetaTagsPro/LinkPreviewContainer.js:4
+msgid "Facebook"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/LinkPreviewContainer.js:4
+msgid "X (Formerly Twitter)"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/LinkPreviewContainer.js:4
+msgid "LinkedIn"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: assets/js/components/customize-meta-tags-pro.d35ee5f63b9dca579ae3.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:56
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagsSettings.js:9
+msgid "Customize Link Preview"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:61
+msgid "Meta Title"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:79
+msgid "Meta title can't be empty"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:83
+msgid "Recommended meta title length is 50-60 characters. Maximum length is 160 characters."
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:91
+msgid "Meta Description"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:103
+msgid "Recommended meta title length is 50-160 characters."
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:111
+msgid "Meta Image"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:115
+msgid "Upload Image"
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:125
+msgid "Upload at least 600x315px image. Recommended size is 1200x630px."
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:127
+msgid "Your uploaded image size is "
+msgstr ""
+
+#: assets/js/components/customize-meta-tag.bbbcc9514f9ee39b0afd.js:1
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:117
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagLinkSettings.js:143
+#: dev_betterlinks/components/UTMBuilderPro/index.js:286
+msgid "Save"
+msgstr ""
+
+#: assets/js/components/customize-meta-tags-pro.d35ee5f63b9dca579ae3.js:1
+#: dev_betterlinks/components/CustomizeMetaTagsPro/CustomizeMetaTagsSettings.js:11
+msgid "When enabled, this will allow you to Customize the Meta attributes of the shortened URL. "
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:35
+msgid "Rotation"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:43
+msgid "Geography"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:51
+msgid "Device"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:88
+msgid "Please set a goal link"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:93
+msgid "Fields can not be empty."
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:109
+msgid "Rotation URLs can't be blank"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:111
+msgid "Your Rotation URLs must add up to 100% in total"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:123
+msgid "Technology URLs can't be blank"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:139
+msgid "Geographic URLs can't be blank"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:141
+msgid "Geographic Country can't be blank"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:167
+msgid "Time Redirect URLs can't be blank"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:162
+msgid "Your Time Period Redirect start time must come before the end time."
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:164
+msgid "Start date or End date can't be blank"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:179
+msgid "Redirection Type:"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:184
+msgid "Redirection Mode:"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:200
+msgid "Target URL 1"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:204
+msgid "Target URL 2"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:215
+#: dev_betterlinks/components/Geographic/index.js:90
+#: dev_betterlinks/components/Rotation/index.js:172
+#: dev_betterlinks/components/Technology/index.js:171
+#: dev_betterlinks/components/Time/index.js:87
+msgid "Add New Link"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:220
+msgid "This will allow to create Rotation URLs and run A/B Split testing. To configure this"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:239
+msgid "Enable Dynamic Redirect"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:252
+msgid "Redirection Type"
+msgstr ""
+
+#: assets/js/components/dynamic-redirect.f61d29a2f3be9103c93d.js:1
+#: dev_betterlinks/components/DynamicRedirect/index.js:274
+msgid "Save & Close"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/ParameterTracking/index.js:18
+msgid "Parameter Tracking"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/GA/index.js:14
+msgid "Universal Analytics (UA) standard has stopped processing data from 1 July 2023. So, you must migrate to GA4 Property to make Google Analytics feature work. For more info, "
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/GA/index.js:27
+msgid "Enable Google Analytics"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/GA/index.js:49
+msgid "API Secret"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/FacebookPixel/index.js:9
+msgid "Enable Facebook Pixel Tracking"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/FacebookPixel/index.js:21
+msgid "Pixel ID"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/FacebookPixel/index.js:23
+msgid "To find your Facebook Pixel ID, "
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/FacebookPixel/index.js:35
+msgid "Pixel API Access Token"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/FacebookPixel/index.js:37
+msgid "To generate your Facebook Pixel Access token, "
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/CustomTrackingScripts.js:12
+msgid "Heads Up! "
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/CustomTrackingScripts.js:13
+msgid "The Custom Scripts only works with Cloaked Redirects right now. It's not available for 301, 302 or 307 redirect types. "
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/CustomTrackingScripts.js:22
+msgid "Enable Custom Scripts"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/CustomTrackingScripts.js:39
+msgid "Global Custom Scripts"
+msgstr ""
+
+#: assets/js/components/external-analytics-pro.8160d4e400b243b7c2ad.js:1
+#: dev_betterlinks/components/ExternalAnalytics/CustomTrackingScripts.js:41
+msgid "Useful for adding any Tracking Script. For more info, "
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/Settings.js:31
+msgid "Please wait until the scan is complete."
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/Settings.js:56
+msgid "Post Types"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/Settings.js:59
+msgid "Select the post types on which you want to perform the Link Scan"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/DataTable.js:39
+msgid "There are no records to display"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/ClearLogsModal.js:25
+msgid "Please wait until the scan is complete"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/ClearLogsModal.js:25
+msgid "Do you want to proceed with clearing logs?"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/FilterLinks.js:15
+msgid "Active Links"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/FilterLinks.js:19
+msgid "Broken Links"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/FilterLinks.js:23
+msgid "403 Forbidden"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/CircleProgress.js:20
+msgid "No Data Found"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:212
+msgid "Clear Logs"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:272
+msgid "Update Status"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:281
+msgid "Choose Post Type and Scan URL"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:293
+msgid "Scanning..."
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:314
+msgid "Total Posts, Pages & Custom Posts:"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:320
+msgid "Total Scaned Posts:"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/index.js:327
+msgid "Total Scaned Links:"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/flc.helper.js:84
+msgid "Link Label"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/flc.helper.js:94
+msgid "Link Label Not Found"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/flc.helper.js:152
+msgid "Post Title"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/flc.helper.js:165
+msgid "Post Type"
+msgstr ""
+
+#: assets/js/components/full-site-link-scanner-pro.0bd1cc8522299ee1c84c.js:1
+#: dev_betterlinks/components/FullSiteLinkChecker/flc.helper.js:171
+msgid "Actions"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Button.js:19
+msgid "Activating..."
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Button.js:19
+msgid "Activate License"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Button.js:29
+msgid "Deactivating..."
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Button.js:29
+msgid "Deactivate"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Button.js:34
+msgid "Verification Required"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/AutoUpdateInfo.js:20
+msgid "Activated"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:18
+msgid "License Verification code has been sent to this "
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:19
+msgid ". Please check your email for the code & insert it below 👇"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:22
+msgid "Enter Your Verification Code"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:24
+msgid "Verifying..."
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:36
+msgid "\"Resend\""
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:43
+msgid "Check out this "
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:45
+msgid "guide"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:47
+msgid " to verify your license key. If you need any assistance with retrieving your License Verification Key, please "
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/Verification.js:49
+msgid "contact support"
+msgstr ""
+
+#: assets/js/components/license.94b53e1eab16620bfda2.js:1
+#: dev_betterlinks/components/License/index.js:153
+#: dev_betterlinks/components/License/index.js:154
+#: dev_betterlinks/components/License/index.js:160
+#: dev_betterlinks/components/License/index.js:161
+msgid "Place Your License Key and Activate"
+msgstr ""
+
+#: assets/js/components/link-extend.5514817d7ceba8269106.js:1
+#: dev_betterlinks/components/PasswordProtection/PasswordField.js:23
+msgid "Password Protection"
+msgstr ""
+
+#: assets/js/components/link-extend.5514817d7ceba8269106.js:1
+#: dev_betterlinks/components/PasswordProtection/PasswordField.js:50
+msgid "Show Instruction"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/PasswordFormTitle.js:31
+msgid "Enable Title"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/PasswordFormTitle.js:35
+msgid "This will enable Title for the Password Protected Form"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/PasswordFormTitle.js:55
+msgid "Title Text"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/ProtectedUrl.js:7
+msgid "Show Protected URL"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/ProtectedUrl.js:11
+msgid "This will allow you to show Shortened (Source) URL in the Password Protected Form."
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AllowedContact.js:31
+msgid "Enable Instruction"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AllowedContact.js:35
+msgid "This will enable option to add Instructions for the Password Protected Form, you can also enable/disable this for individual shortened link"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AllowedContact.js:55
+msgid "Instruction Text"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AdvancedPasswordForm.js:47
+msgid "Advanced Settings"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AdvancedPasswordForm.js:51
+msgid "This will allow you to enable Advanced Configuration for the Password Protected Form"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AdvancedPasswordForm.js:74
+msgid "Form Template"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AdvancedPasswordForm.js:100
+msgid "Button Text"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AdvancedPasswordForm.js:121
+msgid "Accent Color"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/AdvancedPasswordForm.js:124
+msgid "Select the Accent Color for the Password Protected Form"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:151
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:265
+#: dev_betterlinks/components/PasswordProtection/AdvancedPasswordForm.js:139
+msgid "Reset"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/index.js:16
+msgid "Password Protected Redirect"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/index.js:20
+msgid "When enabled, this will allow you to set a Password on your desired Shortened URL created by BetterLinks For more info, "
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/index.js:47
+msgid "Enable Cookie"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/index.js:51
+msgid "This will allow you to Enable Cookie Support for the Password Protection"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/index.js:72
+msgid "Expires After"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/index.js:76
+msgid "Choose how long (in seconds) the Password Protected Redirect cookie will remain active. After this time, users will need to re-enter their password"
+msgstr ""
+
+#: assets/js/components/password-protection-settings-pro.657df40f8d6b744d707a.js:1
+#: dev_betterlinks/components/PasswordProtection/index.js:98
+msgid "Seconds"
+msgstr ""
+
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/CreateLinkExternally/index.js:27
+msgid "No Follow"
+msgstr ""
+
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/CreateLinkExternally/index.js:28
+msgid "Sponsored"
+msgstr ""
+
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/CreateLinkExternally/index.js:29
+msgid "Parameter Forwarding"
+msgstr ""
+
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/CreateLinkExternally/index.js:30
+msgid "Tracking"
+msgstr ""
+
+#: assets/js/components/quick-link.48b2bfb355746bbc4df8.js:1
+#: dev_betterlinks/components/CreateLinkExternally/index.js:31
+msgid "Enable Social Share"
+msgstr ""
+
+#: assets/js/components/role-management.d4960e0ff0bef05e56f2.js:1
+#: dev_betterlinks/components/RoleManagement/index.js:97
+#: dev_betterlinks/components/RoleManagement/index.js:104
+msgid "Failed!"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Twitter.js:46
+msgid "Twitter Share Link"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Twitter.js:47
+msgid "Twitter will automatically truncate or shorten links that exceed 32 characters"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Twitter.js:49
+msgid "Share Text"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Twitter.js:55
+msgid "HashTags"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Twitter.js:61
+msgid "Via"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Twitter.js:67
+msgid "Related"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Email.js:67
+#: dev_betterlinks/components/BuiltInUTMBuilder/Linkedin.js:55
+#: dev_betterlinks/components/BuiltInUTMBuilder/Pinterest.js:53
+#: dev_betterlinks/components/BuiltInUTMBuilder/Reddit.js:43
+#: dev_betterlinks/components/BuiltInUTMBuilder/Twitter.js:74
+msgid "Generate URL"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Linkedin.js:40
+msgid "LinkedIn Share Link"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Linkedin.js:42
+#: dev_betterlinks/components/BuiltInUTMBuilder/Reddit.js:36
+msgid "Title"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Linkedin.js:48
+msgid "Summary"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Email.js:40
+msgid "Email Share Link"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Email.js:42
+msgid "TO"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Email.js:48
+msgid "CC"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Email.js:54
+msgid "Subject"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Email.js:60
+msgid "Body"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Reddit.js:34
+msgid "Reddit Share Link"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Pinterest.js:38
+msgid "Pinterest Share Link"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Pinterest.js:40
+msgid "Media URL"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/Pinterest.js:46
+msgid "Description"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:73
+msgid "Social Share"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:76
+msgid "Social Media"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:84
+msgid "Twitter"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:88
+msgid "Linkedin"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:92
+msgid "Email"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:96
+msgid "Reddit"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:100
+msgid "Pinterest"
+msgstr ""
+
+#: assets/js/components/social-share.611aebd54cceb0669689.js:1
+#: dev_betterlinks/components/BuiltInUTMBuilder/index.js:110
+msgid "Social Media Share"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/SplitWinnerDetails.js:6
+msgid "Conversion is not available yet"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/SplitWinnerDetails.js:9
+msgid "Most Conversion"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/SplitWinnerDetails.js:12
+msgid "Winner Link"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/SplitWinnerDetails.js:16
+msgid "URL:"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/Rotation/index.js:11
+#: dev_betterlinks/components/Rotation/index.js:286
+#: dev_betterlinks/components/SplitTest/SplitWinnerDetails.js:39
+#: dev_betterlinks/utils/helper.js:243
+msgid "Unique Clicks"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/SplitWinnerDetails.js:48
+#: dev_betterlinks/components/SplitTestGraph/index.js:30
+#: dev_betterlinks/utils/helper.js:248
+msgid "Conversions"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/SplitWinnerDetails.js:57
+#: dev_betterlinks/utils/helper.js:253
+msgid "Conversion Rate"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/index.js:28
+#: dev_betterlinks/Hooks/Settings/index.js:62
+msgid "Note:"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/index.js:29
+msgid "Split test"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/index.js:29
+msgid " will complete"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/index.js:29
+msgid " is completed"
+msgstr ""
+
+#: assets/js/components/split-test.bb39fac7ef5b2109dfa0.js:1
+#: dev_betterlinks/components/SplitTest/index.js:36
+msgid "All Clicks"
+msgstr ""
+
+#: assets/js/components/top-analytics-chart.d928a4bb58a9a023556d.js:1
+#: dev_betterlinks/components/Analytics/BarChart.js:25
+msgid "Top OS - Clicks"
+msgstr ""
+
+#: assets/js/components/top-analytics-chart.d928a4bb58a9a023556d.js:1
+#: dev_betterlinks/components/Analytics/BrowserClicksData.js:23
+msgid "Top Browser - Clicks"
+msgstr ""
+
+#: assets/js/components/top-analytics-chart.d928a4bb58a9a023556d.js:1
+#: dev_betterlinks/components/Analytics/MediumClicksData.js:24
+msgid "Top Medium - Clicks"
+msgstr ""
+
+#: assets/js/components/top-analytics-chart.d928a4bb58a9a023556d.js:1
+#: dev_betterlinks/components/Analytics/TopAnalyticsChart.js:13
+msgid "Top 5 Referer - Clicks"
+msgstr ""
+
+#: assets/js/components/top-analytics-chart.d928a4bb58a9a023556d.js:1
+#: dev_betterlinks/components/Analytics/TopAnalyticsChart.js:20
+msgid "Top Social Media - Clicks"
+msgstr ""
+
+#: assets/js/components/top-analytics-chart.d928a4bb58a9a023556d.js:1
+#: dev_betterlinks/components/Analytics/TopAnalyticsChart.js:27
+msgid "Top Devices - Clicks"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/DeleteUTMTemplate.js:18
+msgid "Are you sure to delete this template?"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/DeleteUTMTemplate.js:27
+msgid "Yes"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/DeleteUTMTemplate.js:30
+msgid "Cancel"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:151
+msgid "UTM Builder"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:155
+msgid "Add Campaign Parameters to Track Custom Campaigns"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:161
+msgid "Template"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:165
+msgid "No Template Chosen"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:180
+msgid "Campaign"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:198
+msgid "e.g: Example-Campaign"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:205
+msgid "Medium"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:220
+msgid "e.g: cpc, banner, email"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:225
+msgid "Source"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:240
+msgid "e.g: Twitter, Facebook"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:245
+msgid "Term"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:260
+msgid "e.g: paid keywords"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:265
+msgid "Content"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:280
+msgid "e.g: text AD name"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:313
+msgid "Template name can't be empty"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:321
+msgid "Create"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:329
+msgid "Save New Template"
+msgstr ""
+
+#: assets/js/components/utm-builder-pro.74b089e54b30e17afe71.js:1
+#: dev_betterlinks/components/UTMBuilderPro/index.js:337
+msgid "Save As New"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:88
+msgid "Advanced Options"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:91
+msgid "This will enable Advanced Styling options for the Affiliate Link Disclosure design"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:110
+msgid "Font Size"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:133
+msgid "Background Color"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:136
+msgid "Select the Background Color for the entire Affiliate Link Disclosure Text Background"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:161
+msgid "Width"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:183
+msgid "Padding"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:193
+msgid "Enable Border"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:196
+msgid "This will allow to add border around the entire Affiliate Disclosure Notice"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:215
+msgid "Border Size"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:231
+msgid "px"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:237
+msgid "Border Style"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:258
+msgid "Border Color"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/AffiliateAdvancedOptions.js:275
+msgid "Border Radius"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/QuillEditor.js:31
+msgid "Disclosure Content"
+msgstr ""
+
+#: dev_betterlinks/components/AffiliateLinkDisclosure/QuillEditor.js:35
+msgid "This text and the corresponding link will serve as your disclosure for affiliate links. Both the text and link will be visible when Affiliate Link Disclosure is enabled"
+msgstr ""
+
+#: dev_betterlinks/components/Expired/index.js:52
+msgid "after Expiration"
+msgstr ""
+
+#: dev_betterlinks/components/Geographic/index.js:26
+msgid "Geographic Target URLs"
+msgstr ""
+
+#: dev_betterlinks/components/Geographic/index.js:56
+msgid "Select Country"
+msgstr ""
+
+#: dev_betterlinks/components/LinkOptionsBasic/index.js:18
+msgid "Uncloak"
+msgstr ""
+
+#: dev_betterlinks/components/LinkOptionsBasic/index.js:22
+msgid "This link is under a uncloaked category."
+msgstr ""
+
+#: dev_betterlinks/components/LinkOptionsBasic/index.js:22
+msgid "This will uncloak your link"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:33
+msgid "Weighted"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:34
+msgid "Random"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:44
+msgid "Ongoing"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:47
+msgid "Completed"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:102
+msgid "Redirect Mode"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:115
+msgid "Target URL Rotations"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:180
+msgid "Split Testing"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:202
+msgid "Goal Link"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:206
+msgid "To check the Conversion analytics, make sure that you have \"Tracking\" option enabled in your respective Goal Link Settings, for more info, "
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:232
+msgid "To use Split Testing, make sure that you have created a shortened URL for your Goal Link from BetterLinks Settings. For more info, check out this "
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:238
+msgid "doc"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:252
+msgid "Expire Split Test"
+msgstr ""
+
+#: dev_betterlinks/components/Rotation/index.js:262
+msgid "When enabled, Split Test will stop collecting Click & Conversion Data after reaching Desired Clicks/Unique Clicks."
+msgstr ""
+
+#: dev_betterlinks/components/SplitTestGraph/index.js:20
+msgid "Total Click"
+msgstr ""
+
+#: dev_betterlinks/components/SplitTestGraph/index.js:25
+msgid "Unique Click"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:7
+msgid "Desktop"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:11
+msgid "Mobile"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:15
+msgid "Phone"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:19
+msgid "Tablet"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:26
+msgid "Android"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:30
+msgid "IOS"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:34
+msgid "Linux"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:38
+msgid "Mac"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:42
+msgid "Windows"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:49
+msgid "Amazon Silk"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:53
+msgid "Andorid"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:57
+msgid "Chrome"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:61
+msgid "Chromium"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:65
+msgid "Firefox"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:69
+msgid "Kindle"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:73
+msgid "Opera"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:77
+msgid "Opera Coast"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:81
+msgid "Safari"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:85
+msgid "Edge"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:96
+msgid "Device Based Target URLs"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:115
+msgid "Device (any)"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:125
+msgid "OS (any)"
+msgstr ""
+
+#: dev_betterlinks/components/Technology/index.js:135
+msgid "Browser (any)"
+msgstr ""
+
+#: dev_betterlinks/components/Time/index.js:16
+msgid "Time Based Target URLs"
+msgstr ""
+
+#: dev_betterlinks/components/Time/index.js:29
+msgid "Start Date"
+msgstr ""
+
+#: dev_betterlinks/components/Time/index.js:42
+msgid "End Date"
+msgstr ""
+
+#: dev_betterlinks/Hooks/Link/index.js:73
+msgid "Split Test Analytics"
+msgstr ""
+
+#: dev_betterlinks/Hooks/Settings/index.js:43
+#: dev_betterlinks/Hooks/Settings/index.js:189
+msgid "Force HTTPS"
+msgstr ""
+
+#: dev_betterlinks/Hooks/Settings/index.js:54
+#: dev_betterlinks/Hooks/Settings/index.js:202
+msgid "Enable HTTPS Redirection"
+msgstr ""
+
+#: dev_betterlinks/Hooks/Settings/index.js:57
+#: dev_betterlinks/Hooks/Settings/index.js:205
+msgid "This will allow you to redirect your Target URLs in HTTPS."
+msgstr ""
+
+#: dev_betterlinks/Hooks/Settings/index.js:63
+#: dev_betterlinks/Hooks/Settings/index.js:211
+msgid "For this feature to work, make sure that the website where you are trying to redirect has SSL configured."
+msgstr ""
+
+#: dev_betterlinks/Hooks/Settings/index.js:69
+msgid "Uncloaked Categories"
+msgstr ""
+
+#: dev_betterlinks/Hooks/Settings/index.js:97
+msgid "Select the categories you want to be uncloaked"
+msgstr ""
+
+#: dev_betterlinks/Hooks/Settings/index.js:110
+msgid "Role Management"
+msgstr ""
+
+#: dev_betterlinks/Hooks/Settings/index.js:112
+msgid "License"
+msgstr ""
+
+#: dev_betterlinks/utils/data.js:9
+msgid "Schedule"
+msgstr ""
+
+#: dev_betterlinks/utils/data.js:23
+msgid "Solid"
+msgstr ""
+
+#: dev_betterlinks/utils/data.js:27
+msgid "Dashed"
+msgstr ""
+
+#: dev_betterlinks/utils/data.js:31
+msgid "Dotted"
+msgstr ""
+
+#: dev_betterlinks/utils/data.js:38
+msgid "Layout 1"
+msgstr ""
+
+#: dev_betterlinks/utils/data.js:42
+msgid "Layout 2"
+msgstr ""
+
+#: dev_betterlinks/utils/data.js:46
+msgid "Layout 3"
+msgstr ""
+
+#: dev_betterlinks/utils/helper.js:103
+msgid "Daily"
+msgstr ""
+
+#: dev_betterlinks/utils/helper.js:107
+msgid "Weekly"
+msgstr ""
+
+#: dev_betterlinks/utils/helper.js:111
+msgid "Monthly"
+msgstr ""
+
+#: dev_betterlinks/utils/helper.js:115
+msgid "Yearly"
+msgstr ""
+
+#: dev_betterlinks/utils/helper.js:219
+msgid "Ranking by Conversions"
+msgstr ""
+
+#: dev_betterlinks/utils/helper.js:232
+msgid "URL"
+msgstr ""
+
+#: dev_betterlinks/utils/helper.js:311
+msgid "Please fill in your custom domain or ensure it's a valid URL."
+msgstr ""
+
+#: dev_betterlinks/utils/helper.js:315
+msgid "Please verify first."
+msgstr ""
